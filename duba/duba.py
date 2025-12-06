@@ -24,4 +24,8 @@ class Duba:
     """
 
     def __init__(self):
-        print("Duba imported...")
+        """
+            Main intialisation of the default settings and hyperparameters
+        """
+        print("Duba created...")
+
