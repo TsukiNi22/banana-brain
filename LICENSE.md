@@ -1,10 +1,10 @@
-Copyright (c) 2026 Tsukini
+Copyright (c) 2026 TsukiNi
 
 banana-brain is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
 International License (CC BY-NC-SA 4.0), reproduced below.
 
 Commercial use, of this work or of any adapted work, is not allowed without a separate
-agreement with the author. For commercial licensing, contact Tsukini on GitHub:
+agreement with the author. For commercial licensing, contact TsukiNi on GitHub:
 https://github.com/TsukiNi22
 
 ---

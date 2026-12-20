@@ -212,9 +212,9 @@ The release of the packages (channel `stable`) and the GitHub release are only t
 ![CC-BY-NC-SA-4.0](https://img.shields.io/badge/build-CC--BY--NC--SA--4.0-brightgreen?style=for-the-badge&logo=github&label=Licence&link=https%3A%2F%2Fgithub.com%2FTsukiNi22%2Fbanana-brain%2Fblob%2Fmain%2FLICENSE.md)
 
 This project is licensed under [CC BY-NC-SA 4.0](LICENSE.md) (`CC-BY-NC-SA-4.0`):
-- free for personal and educational use, modification and sharing, with credit to **Tsukini**
+- free for personal and educational use, modification and sharing, with credit to **TsukiNi**
 - any adapted work must be shared under the same license and keep the credit
 - no commercial use, of this project or of any adapted work, without the author's agreement
 
 > [!NOTE]
-> For commercial use, contact [Tsukini on GitHub](https://github.com/TsukiNi22) to discuss a separate license.
+> For commercial use, contact [TsukiNi on GitHub](https://github.com/TsukiNi22) to discuss a separate license.
